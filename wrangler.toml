@@ -1,0 +1,10 @@
+name = "trojanws-cfworker"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# 可选：通过环境变量覆盖默认值
+# [vars]
+# PASSWORD = "anonymous"
+# WS_PATH = "/p"
+# PROXY_URL = "socks5://proxy.example.com:443"

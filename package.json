@@ -1,0 +1,18 @@
+{
+  "name": "trojanws-cfworker",
+  "version": "1.0.0",
+  "description": "Trojan + WebSocket server for Cloudflare Workers (TypeScript)",
+  "private": true,
+  "scripts": {
+    "build": "wrangler deploy --dry-run --outdir=dist",
+    "type-check": "tsc --noEmit",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260711.1",
+    "typescript": "^5.4.0",
+    "wrangler": "^3.28.0"
+  }
+}
